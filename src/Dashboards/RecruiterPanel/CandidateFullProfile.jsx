@@ -118,8 +118,9 @@ export default function CandidateProfilePage() {
   }
 
   // Remarks list (array)
-  const remarksList = candidate.remarks || [];
-
+  const remarksList = Array.isArray(candidate.remarks)
+  ? candidate.remarks
+  : [];
   // View resume
   const handleResumeView = async (candidateId) => {
     try {

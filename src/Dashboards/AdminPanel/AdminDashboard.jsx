@@ -198,6 +198,13 @@ export default function AdminDashboard() {
           sub="Today"
         />
 
+         <DashboardCard
+    icon={<FiCalendar />}
+    title="New Candidates"
+    value={analyticsData?.yesterdayCount || 0}
+    sub="Yesterday"
+  />
+
         <DashboardCard
           icon={<FiCalendar />}
           title="New Candidates"
